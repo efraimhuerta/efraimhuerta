@@ -2,7 +2,7 @@
   
 # 👋 Olá, eu sou Efraim Huerta!
   
-### Um entusiasta de tecnologia e desenvolvedor focado em automação e soluções back-end.
+### Com um olhar humano em tecnologia sou um entusiasta e amante Linux e focado em automação e soluções back-end.
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou um profissional apaixonado por resolver problemas através do código. Tenho experiência em desenvolvimento de scripts, automação de processos e integração de sistemas. Estou sempre em busca de aprender novas tecnologias para criar soluções eficientes e robustas.
+Sou um profissional apaixonado por resolver problemas através não so do código mas em qualquer sistema e tecnologia. Tenho experiência em Infraestrutura de Rede, Automações, Segurança da Informação, desenvolvimento de scripts, processos e integração de sistemas. Estou sempre em busca de aprender novas tecnologias para criar soluções eficientes e robustas.
 
 - 🔭 Atualmente estou trabalhando no meu projeto **[Cross-Platform GDrive Backup](https://github.com/efraimhuerta/crossplatformgdrivebackup)**, uma solução completa para backups automatizados.
 - 🌱 Estou sempre aprimorando minhas habilidades em Python e explorando o ecossistema de Cloud.
